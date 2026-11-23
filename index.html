@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Star Planet - marketplace sepatu nyaman dan terjangkau.">
+  <title>Star Planet | Marketplace Sepatu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="#beranda"><span>Star</span><strong>Planet</strong></a>
+<nav class="main-nav" id="mainNav">
+<a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#menu">Menu</a><a href="#kontak">Kontak</a>
+</nav>
+<div class="header-tools">
+<button aria-label="Cari" class="icon-button" data-search-toggle=""><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.2 4.2"/></svg></button>
+<a aria-label="Favorit" class="icon-button" data-fav-view href="#menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></a>
+<a aria-label="Keranjang" class="icon-button" href="#menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h2l2.4 12.5a2 2 0 0 0 2 1.5h8.8a2 2 0 0 0 2-1.6L22 7H6"/><circle cx="10" cy="20" r="1"/><circle cx="19" cy="20" r="1"/></svg></a>
+<a aria-label="Akun" class="icon-button user-icon" href="#admin"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.7-3.8 3.2-6 7-6s6.3 2.2 7 6"/></svg></a>
+<button aria-label="Buka menu" class="menu-toggle" data-menu-toggle="">☰</button>
+</div>
+</header>
+<div class="search-strip" id="searchStrip"><input id="globalSearch" placeholder="Cari sepatu favoritmu..." type="search"/><a class="btn btn-cari-menu" href="#menu">Cari Di Menu</a></div>
+<main>
+<div class="page-view" id="page-beranda" data-page="beranda">
+
+<section class="hero container">
+<div class="hero-copy"><span class="eyebrow">KOLEKSI TERBARU</span><h1>TEMPAT PENJUALAN<br/>SEPATU YANG PALING<br/><em>KEREN</em></h1>
+<p>Tersedia berbagai jenis sepatu, termasuk ukuran besar, sehingga penggguna terasa nyaman saat memakainya.</p>
+<div class="button-row"><a class="btn btn-orange" href="#menu">Lihat Koleksi</a><a class="btn btn-outline" href="#tentang">Tentang Kami</a></div></div>
+<div class="hero-art"><img alt="foto" src="Gambar_sepatu/WhatsApp Image 2026-11-14 at 23.52.40.jpeg"/></div><div class="hero-indicators" aria-hidden="true"><span class="active"></span><span></span><span></span></div>
+</section>
+<section class="section container">
+<div class="section-heading"><div><span class="eyebrow">PRODUK PILIHAN</span><h2>Favorit Pelanggan</h2></div><a class="btn btn-lihat-semua" href="#menu">Lihat Semua</a></div>
+<div class="product-grid home-products" id="homeProducts"></div>
+</section>
+<section class="section container benefits"><div class="center-heading"><span class="eyebrow">KENAPA STAR PLANET</span><h2>Belanja Jadi Lebih Mudah</h2></div>
+<div class="benefit-grid"><article class="benefit-card blue"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M7 6v4m4-4v3m4-3v4m4-4v3"/></svg></span><h3>Ukuran Lengkap</h3><p>Dari ukuran kecil sampai ukuran besar, supaya semua orang menemukan sepatu yang pas.</p></article>
+<article class="benefit-card peach"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h11v11H3z"/><path d="M14 10h4l3 3v4h-7z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="17.5" cy="18" r="1.5"/></svg></span><h3>Gratis Ongkir</h3><p>Pesan dari rumah, sepatu diantar langsung ke depan pintu tanpa biaya kirim.</p></article>
+<article class="benefit-card lavender"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 19 6v5c0 4.6-2.9 7.8-7 10-4.1-2.2-7-5.4-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Belanja Aman</h3><p>Barang dicek dulu sebelum dikirim, dan mudah ditukar bila ukuran kurang pas.</p></article></div>
+</section>
+<section class="promo container" id="promo"><div><h2>Diskon Spesial Menunggu Kamu</h2><p>Pilih sepatu favoritmu sekarang dan nikmati penawaran terbaik dari Star Planet.</p><a class="btn btn-dark" href="#menu">Belanja Sekarang</a></div><div class="promo-art"><img alt="Sneaker pilihan Star Planet" src="Gambar_sepatu/WhatsApp Image 2026-11-16 at 20.20.26.jpeg"></div></section>
+
+</div>
+<div class="page-view" id="page-tentang" data-page="tentang">
+
+<section class="page-intro container about-hero"><div class="about-copy"><span class="eyebrow">TENTANG KAMI</span><h1>Cerita di Balik Star Planet</h1>
+<p>Star Planet hadir di Salatiga untuk membantu setiap orang menemukan sepatu yang pas: nyaman dipakai, tampil keren, dan harganya bersahabat.</p>
+<p>Kami menyediakan berbagai jenis sepatu, termasuk ukuran besar, supaya semua orang bisa merasakan kenyamanan yang sama setiap hari.</p><a class="btn btn-orange" href="#menu">Lihat Koleksi</a></div><div class="about-art"><img alt="Foto" src="Gambar_sepatu/WhatsApp Image 2026-11-16 at 14.52.49.jpeg"></div></section>
+<section class="section container values"><div class="center-heading"><span class="eyebrow">NILAI KAMI</span><h2>Yang Kami Pegang</h2></div><div class="value-grid">
+<article><b>01</b><h3>Kualitas Terjaga</h3><p>Setiap sepatu dipilih dan dicek agar awet dan nyaman untuk dipakai sehari-hari.</p></article>
+<article><b>02</b><h3>Ukuran untuk Semua</h3><p>Pilihan ukuran lengkap, termasuk ukuran besar yang sering sulit ditemukan.</p></article>
+<article><b>03</b><h3>Pelayanan Ramah</h3><p>Siap membantu memilih ukuran, model, dan warna sampai kamu benar-benar yakin.</p></article></div></section>
+<section class="contact-info-strip container"><div><span class="contact-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><b>Alamat</b><span>[NAMA JALAN], Salatiga, Jawa Tengah</span></div><div><span class="contact-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Jam Buka</b><span>07.00 WIB - 20.00 WIB</span></div><div><span class="contact-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z"/></svg></span><b>WhatsApp</b><span>0831789676544</span></div></section>
+
+</div>
+<div class="page-view" id="page-menu" data-page="menu">
+
+<section class="menu-hero"><div class="container menu-hero-inner"><div><div class="crumb"><a href="#beranda">Beranda</a></div><h1>Menu Produk</h1><p>Pilih sepatu favoritmu, lihat harga dan ulasan bintangnya, lalu<br/> masukkan ke keranjang.</p></div><img alt="Promo sale star planet" src="Gambar_sepatu/WhatsApp Image 2026-11-16 at 20.32.54.jpeg"></div></section>
+<section class="container menu-layout">
+<div class="catalog-area"><div class="catalog-toolbar"><div class="category-list"><button class="category active" data-category="Semua">Semua</button><button class="category" data-category="Sneakers">Sneakers</button><button class="category" data-category="Formal">Formal</button><button class="category" data-category="Santai">Santai</button></div><select aria-label="Urutkan produk" id="sortProducts"><option value="newest">Urutkan: Terbaru</option><option value="low">Harga Terendah</option><option value="high">Harga Tertinggi</option></select></div>
+<div class="product-grid menu-products" id="menuProducts"></div></div>
+<aside class="cart-panel" id="keranjang"><div class="cart-title"><h2>Keranjang</h2><span id="cartCount">2 item</span></div><div id="cartItems"></div><div class="cart-totals"><div><span>Subtotal</span><b id="cartSubtotal">Rp 700.000</b></div><div><span>Ongkir</span><b>Gratis</b></div><div class="total"><span>Total</span><b id="cartTotal">Rp 700.000</b></div></div><a class="btn btn-orange full" href="#pembayaran">Checkout</a><small>Isi keranjang hanya contoh.</small></aside>
+</section>
+
+</div>
+<div class="page-view" id="page-pembayaran" data-page="pembayaran">
+
+<section class="container page-top"><div class="payment-heading payment-hero"><div><div class="crumb"><a href="#beranda">Beranda</a></div><h1>Metode Pembayaran</h1><p>Pilih cara bayar yang paling mudah untukmu, lalu selesaikan pesananmu.</p></div><div class="steps"><span><b>1</b><small>Keranjang</small></span><i></i><span class="current"><b>2</b><small>Pembayaran</small></span><i></i><span><b>3</b><small>Selesai</small></span></div></div>
+<div class="payment-layout"><section class="panel"><h2>Pilih Metode Pembayaran</h2>
+<label class="payment-option"><input checked="" name="payment" type="radio" value="Transfer Bank"/><span class="payment-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m2 8 10-5 10 5M3 10h18M5 10v8m4-8v8m6-8v8m4-8v8M2 21h20"/></svg></span><span><b>Transfer Bank</b><small>BCA, BRI, Mandiri, BNI</small></span></label>
+<label class="payment-option"><input name="payment" type="radio" value="E-Wallet"/><span class="payment-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18m-5 5h2"/></svg></span><span><b>E-Wallet</b><small>GoPay, OVO, DANA, ShopeePay</small></span></label>
+<label class="payment-option"><input name="payment" type="radio" value="QRIS"/><span class="payment-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM19 14v2m-5 5h6v-3"/></svg></span><span><b>QRIS</b><small>Scan dengan aplikasi bank atau e-wallet apa saja</small></span></label>
+<label class="payment-option"><input name="payment" type="radio" value="COD"/><span class="payment-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 8h.01M18 16h.01"/></svg></span><span><b>Bayar di Tempat (COD)</b><small>Bayar saat pesanan diterima</small></span></label>
+<div class="transfer-details" id="transferDetails"><h3>Detail Transfer</h3><div><b>BCA</b><span>[NO. REKENING] a.n. [NAMA PEMILIK]</span><button data-copy="[NO. REKENING]">Salin</button></div><div><b>BRI</b><span>[NO. REKENING] a.n. [NAMA PEMILIK]</span><button data-copy="[NO. REKENING]">Salin</button></div><div><b>Mandiri</b><span>[NO. REKENING] a.n. [NAMA PEMILIK]</span><button data-copy="[NO. REKENING]">Salin</button></div><p>Setelah transfer, kirim bukti pembayaran ke WhatsApp 0831789676544 agar pesananmu segera diproses.</p></div></section>
+<aside class="panel order-summary"><h2>Ringkasan Pesanan</h2><div id="paymentItems"></div><div class="cart-totals"><div><span>Subtotal</span><b id="paymentSubtotal">Rp 0</b></div><div><span>Ongkir</span><b>Gratis</b></div><div class="total"><span>Total</span><b id="paymentTotal">Rp 0</b></div></div><button class="btn btn-orange full" id="payButton">Bayar Sekarang <span aria-hidden="true"></span></button><small>Pesanan dikonfirmasi lewat WhatsApp setelah pembayaran.</small></aside></div>
+<section class="panel" id="checkoutResult" aria-live="polite" hidden><h2>Pesanan siap dikonfirmasi</h2><p>Periksa ringkasan berikut, lalu lanjutkan ke WhatsApp untuk mengonfirmasi pesanan dan mengirim detail penerima.</p><div id="checkoutItems"></div><div class="cart-totals"><div><span>Metode pembayaran</span><b id="checkoutMethod"></b></div><div><span>Ongkir</span><b>Gratis</b></div><div class="total"><span>Total</span><b id="checkoutTotal"></b></div></div><a class="btn btn-orange full" id="checkoutWhatsapp" href="#" rel="noopener noreferrer" target="_blank">Konfirmasi Pesanan via WhatsApp</a></section></section>
+
+</div>
+<div class="page-view" id="page-kontak" data-page="kontak">
+
+<section class="container page-top contact-page"><div class="contact-hero"><div class="crumb"><a href="#beranda">Beranda</a></div><h1>Hubungi Kami</h1><p>Ada pertanyaan soal ukuran, stok, atau pesanan? Kirim pesan dan<br/> kami balas secepatnya.</p></div>
+<div class="contact-layout"><form class="panel contact-form" id="contactForm"><h2>Kirim Pesan</h2><label>Nama<input placeholder="Nama lengkap" required="" type="text"/></label><label>WhatsApp atau Email<input placeholder="Nomor WhatsApp / alamat email" required="" type="text"/></label><label>Pesan<textarea placeholder="Tulis pesanmu di sini" required="" rows="5"></textarea></label><button class="btn btn-orange" type="submit">Kirim Pesan</button></form>
+<aside class="panel store-info"><h2>Informasi Toko</h2><div><span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><b>Alamat</b><p>[NAMA JALAN], Salatiga, Jawa Tengah</p></div><div><span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Jam Buka</b><p>07.00 WIB - 20.00 WIB</p></div><div><span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z"/></svg></span><b>WhatsApp</b><p>0831789676544</p></div><div><span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><b>Email</b><p>Starplanett@gmail.com</p></div></aside></div></section>
+
+</div>
+<div class="page-view" id="page-admin" data-page="admin">
+<div class="admin-body"><aside class="admin-sidebar"><a class="brand" href="#beranda"><span>Star</span><strong>Planet</strong></a><span class="admin-label">PANEL ADMIN</span><a class="selected" href="#admin"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span></a><a href="#produk"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 3 9 5v8l-9 5-9-5V8z"/><path d="m3 8 9 5 9-5m-9 5v8"/></svg><span>Produk</span></a><a href="#pesanan"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5h6M9 10h6m-6 4h6"/></svg><span>Pesanan</span></a><a href="#pelanggan"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c.5-3.2 2.5-5 6-5s5.5 1.8 6 5m1-12a3 3 0 0 1 0 6m1 2c2.4.4 3.7 1.7 4 4"/></svg><span>Pelanggan</span></a><a href="#laporan"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V4m0 16h17M8 16v-5m5 5V8m5 8V5"/></svg><span>Laporan</span></a><a href="#admin"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3m10-10h-3M5 12H2m17.1 7.1-2.1-2.1M7 7 4.9 4.9m14.2 0L17 7M7 17l-2.1 2.1"/></svg><span>Pengaturan</span></a><a class="logout" href="#beranda"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 17l5-5-5-5m5 5H3m9-9h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7"/></svg><span>Keluar</span></a></aside><div class="admin-main">
+<header class="admin-top"><div><h1>Dashboard</h1><span>Ringkasan toko hari ini</span></div><div class="admin-search"><label class="admin-search-field"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.2 4.2"/></svg><input aria-label="Cari pesanan atau produk" placeholder="Cari pesanan atau produk"/></label><button aria-label="Notifikasi" class="admin-notifications"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12a2 2 0 0 0 4 0"/></svg></button><span class="admin-avatar">A</span><b>Admin</b></div></header>
+<section class="stats-grid"><article><span>Total Penjualan</span><b>Rp 12.450.000</b><small>Bulan ini</small></article><article><span>Pesanan Baru</span><b>24</b><small>Perlu diproses</small></article><article><span>Produk Aktif</span><b>48</b><small>Di katalog</small></article><article id="pelanggan"><span>Pelanggan</span><b>312</b><small>Terdaftar</small></article></section>
+<section class="admin-content-grid"><article class="admin-card sales-chart" id="laporan"><h2>Penjualan Mingguan</h2><small>Satuan: jutaan rupiah (contoh)</small><div class="bars"><i style="height:42%"></i><i style="height:60%"></i><i style="height:50%"></i><i style="height:76%"></i><i style="height:66%"></i><i class="highlight" style="height:92%"></i><i style="height:82%"></i></div><div class="days"><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span></div></article>
+<article class="admin-card best-products" id="produk"><h2>Produk Terlaris</h2><p style="--progress:100%">Sneaker Putih Classic <b>82 terjual</b></p><p style="--progress:78%">Kanvas Merah High-Top <b>64 terjual</b></p><p style="--progress:57%">Loafer Biru Santai <b>47 terjual</b></p><p style="--progress:40%">Sneaker Hitam Urban <b>33 terjual</b></p></article></section>
+<article class="admin-card orders" id="pesanan"><div class="section-heading"><h2>Pesanan Terbaru</h2><a class="btn btn-Lihat-semua" href="#menu">Lihat semua</a></div><div class="table-wrap"><table><thead><tr><th>ID</th><th>PELANGGAN</th><th>PRODUK</th><th>TOTAL</th><th>STATUS</th></tr></thead><tbody><tr><td>#TS-1042</td><td>Rina Putri</td><td>Sneaker Putih Classic</td><td>Rp 300.000</td><td><span class="status shipped">Dikirim</span></td></tr><tr><td>#TS-1041</td><td>Budi Santoso</td><td>Loafer Biru Santai</td><td>Rp 400.000</td><td><span class="status process">Diproses</span></td></tr><tr><td>#TS-1040</td><td>Dewi LeStari</td><td>Kanvas Merah High-Top</td><td>Rp 200.000</td><td><span class="status pending">Menunggu Bayar</span></td></tr><tr><td>#TS-1039</td><td>Andi Wijaya</td><td>Sneaker Hitam Urban</td><td>Rp 350.000</td><td><span class="status completed">Selesai</span></td></tr><tr><td>#TS-1038</td><td>Maya Sari</td><td>Slip-On Krem Santai</td><td>Rp 180.000</td><td><span class="status completed">Selesai</span></td></tr></tbody></table></div></article>
+<section class="stock-section"><h2>Stok Menipis</h2><div><article><b>Pantofel Cokelat Klasik</b><span>Sisa 3 pasang</span></article><article><b>Kanvas Merah Low</b><span>Sisa 5 pasang</span></article><article><b>Slip-On Krem Santai</b><span>Sisa 6 pasang</span></article></div><small>* Semua angka dan nama pada dashboard ini adalah data contoh.</small></section>
+</div></div>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="footer-grid">
+<div><a class="brand footer-brand" href="#beranda"><span>Star</span><strong>Planet</strong></a><p>Toko sepatu di Salatiga. Sepatu nyaman, tampil keren, harga bersahabat, tersedia juga ukuran besar.</p></div>
+<div><h4>Belanja</h4><a href="#menu">Menu Produk</a><a href="#menu">Keranjang</a><a href="#beranda">Promo</a><a href="#pembayaran">Cara Pemesanan</a></div>
+<div><h4>Toko</h4><a href="#tentang">Tentang Kami</a><a href="#kontak">Kontak</a><a href="#pembayaran">Pengiriman</a><a href="#beranda">Salatiga, Jawa Tengah</a></div>
+<div><h4>Hubungi</h4><p>[NAMA JALAN], Salatiga, Jawa Tengah</p><p>0831789676544</p><p>Starplanett@gmail.com</p><p>07.00 WIB - 20.00 WIB</p></div>
+</div>
+<div class="copyright">© Star Planet. Semua hak dilindungi.</div>
+</footer>
+</body>
+</html>
