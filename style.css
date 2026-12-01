@@ -2792,3 +2792,13 @@ body {
 .stats-grid article:nth-child(n) {
   border-top-color: #f26a21;
 }
+
+/* Logo */
+.brand.has-logo{flex-direction:row;align-items:center;gap:10px}
+.brand-logo{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.brand-text{display:flex;flex-direction:column;line-height:.95}
+
+/* Panduan ukuran sepatu */
+.size-guide{margin-bottom:60px}
+.size-guide>p{font-size:12px;color:var(--muted);margin:4px 0 0}
+.size-guide table{font-size:13px}
