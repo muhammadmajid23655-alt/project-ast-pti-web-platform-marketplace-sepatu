@@ -72,7 +72,6 @@ function kartu(p) {
         <li><span>Ukuran</span><b>${p.ukuran}</b></li>
       </ul>
       <div class="product-meta">
-        <span><b>★</b> 4.9</span>
         <span class="shipping">${ikonTruk} Gratis Ongkir</span>
       </div>
       <button class="order-btn" onclick="pesan(${p.id})">PESAN</button>
